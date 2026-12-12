@@ -8,7 +8,7 @@ spec:
     spec:
       containers:
       - name: netcat
-        image: alpine
+        image: alpine@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc
         command: ["/bin/sh", "-c"]
         args: [
           "echo 'test.metric:42|g|#myKey:myVal' | nc -u -w 1 -v otelcolsvc.e2estatsd.svc.cluster.local 8125 && \
