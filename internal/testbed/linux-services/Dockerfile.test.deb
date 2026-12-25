@@ -1,5 +1,5 @@
 # A debian image with systemd enabled
-FROM debian:13@sha256:2c91e484d93f0830a7e05a2b9d92a7b102be7cab562198b984a84fdbc7806d91
+FROM debian:13@sha256:db311a288aef4e4e0a3c2c1de9a948150774c7a16ac449fc117c899faff8902c
 
 ENV container docker
 ENV DEBIAN_FRONTEND noninteractive
